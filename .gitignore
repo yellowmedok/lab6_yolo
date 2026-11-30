@@ -1,0 +1,26 @@
+# Віртуальне середовище та кеш Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Важкі ваги моделей та результати тренувань/інференсу
+*.pt
+*.pth
+*.onnx
+*.mp4
+runs/
+results/
+
+# Датасети та тимчасові файли розмітки
+dataset_pcb/
+pcb_dataset/
+get_dataset/raw_dataset/
+get_dataset/annotations_cache.json
+test_data/
+
+# Системні файли macOS та редакторів
+.DS_Store
+.vscode/
+.idea/
